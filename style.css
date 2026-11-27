@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f386ab;
+    color: #754d5e;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background-color: #000000;
+    color: #dac5c5;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.tarjeta {
+    background-color: #f8f2f2;
+    border: 10px solid #f7b7b7;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+button {
+    background-color: #000000;
+    color: #ff0000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b6a3a3;
+}
+
